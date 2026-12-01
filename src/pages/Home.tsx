@@ -6,7 +6,7 @@ import WorkHistory from "../components/home/WorkHistory";
 import Recommendations from "../components/home/Recommendations";
 import "../styles/home.css";
 import { recommendations } from "../data/recommendations";
-import PhotoGrid from "../components/home/PhotoGrid";
+// import PhotoGrid from "../components/home/PhotoGrid";
 
 export default function Home() {
   return (
@@ -14,7 +14,7 @@ export default function Home() {
       <Hero />
       <SocialMedia />
       {/* <Summary /> */}
-      <PhotoGrid />
+      {/* <PhotoGrid /> */}
       <Description />
       <WorkHistory />
       <Recommendations recommendation={recommendations} />

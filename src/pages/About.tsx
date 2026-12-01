@@ -26,7 +26,8 @@ export default function About() {
         <img
           id="about-me-pic-one"
           // src="https://i.postimg.cc/52rXXdxG/About-Page-1.jpg"
-          src="https://i.postimg.cc/J42rqN92/About-Page-3.jpg"
+          // src="https://i.postimg.cc/J42rqN92/About-Page-3.jpg"
+          src="https://i.postimg.cc/ZRfrcVTc/KAI-6527.jpg"
           // src="https://i.postimg.cc/rFSDz1YG/signal-2026-11-14-10-48-47-175.jpg"
         />
         <p>
@@ -99,7 +100,7 @@ export default function About() {
         <img
           id="about-me-pic-three"
           // src="https://i.postimg.cc/J42rqN92/About-Page-3.jpg"
-          src="https://i.postimg.cc/52rXXdxG/About-Page-1.jpg"
+          src="https://i.postimg.cc/fyT8WVL3/KAI-7394-2.jpg"
           // src="https://i.postimg.cc/mDvrgkYj/PXL-20260510-062718607.jpg"
         />
         <p>
@@ -170,7 +171,9 @@ export default function About() {
         </p>
         <img
           id="about-me-pic-four"
-          src="https://i.postimg.cc/q78p49gD/About-Page-4.jpg"
+          // src="https://i.postimg.cc/q78p49gD/About-Page-4.jpg"
+          // src="https://i.postimg.cc/52rXXdxG/About-Page-1.jpg"
+          src="https://i.postimg.cc/mkHSVJmC/KAI-1686.jpg"
         />
         <p>
           Accenture became the best thing to me as I learnt so much from
