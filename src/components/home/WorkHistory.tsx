@@ -4,7 +4,7 @@ const WorkHistory = () => {
       {/* <h2>Work History</h2> */}
       <div className="card--work-history">
         <span className="highlight">
-          ⛱️ Career Sabbatical | Personal Goal Pursuit
+          🌱 Career break | Health and well-being
         </span>
         <div className="mimic-p">July 2025 - September 2026</div>
         <p>
