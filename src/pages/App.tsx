@@ -46,12 +46,10 @@ function App() {
   return (
     <>
       <div className="terminal-line">
-        <span className="prompt">root@unix:~/drwongkc{/* (main *)*/}#</span>
+        <span className="prompt">[root@localhost ~]# </span>
         <span className="typing-text">
-          msg me on WhatsApp{" :-)"}
-          <span className="cursor" style={{ color: "#b8cfb3" }}>
-            _
-          </span>
+          welcome user{" :)"}
+          <span className="cursor">_</span>
         </span>
       </div>
       <div id="container--main">
