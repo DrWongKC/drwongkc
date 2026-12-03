@@ -48,7 +48,7 @@ function App() {
       <div className="terminal-line">
         <span className="prompt">root@unix:~/drwongkc{/* (main *)*/}#</span>
         <span className="typing-text">
-          reach me via WhatsApp
+          msg me on WhatsApp{" :-)"}
           <span className="cursor" style={{ color: "#b8cfb3" }}>
             _
           </span>
