@@ -106,7 +106,8 @@ li {
   color: #00ff41; /* Classic Homebrew green */
   font-size: 1.25em;
   display: inline-flex;
-  align-items: center;
+  /* align-items: center; */
+  text-align: left !important;
 }
 
 .cursor,
@@ -129,19 +130,20 @@ li {
 }
 
 .typing-text {
+  color: #b8cfb3;
   margin-left: 5px;
   overflow: hidden;
   white-space: nowrap;
   /*border-right: 3px solid #333; /* The blinking cursor */
   width: 0;
   animation:
-    typing 6s steps(66) forwards,
+    typing 6s steps(50) forwards,
     blink 0.75s step-end infinite;
 }
 
 @keyframes typing {
   to {
-    width: 66ch; /* Must match the exact number of characters in your text */
+    width: 50ch; /* Must match the exact number of characters in your text */
   }
 }
 
