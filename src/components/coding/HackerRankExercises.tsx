@@ -7,8 +7,7 @@ const { Panel } = Collapse;
 // Change the theme here ONCE
 const ACTIVE_THEME = solarizedLight;
 const CUSTOM_STYLE = {
-  background: "#2c2c2c",
-  border: "1px dashed #4add82",
+  border: "3.75px dashed #b8cfb3",
   borderRadius: "8px",
   padding: "16px",
 };

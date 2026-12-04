@@ -11,12 +11,11 @@
 
 .flex-container {
   display: flex;
-  padding: 20px;
 }
 
 .flex-div {
   flex: 1;
-  padding: 10px;
+  padding: 25px;
 }
 
 .flex-img {
@@ -26,5 +25,5 @@
 
 /* Divider line between stacked panels */
 .ant-collapse > .ant-collapse-item {
-  border-bottom: 2.5px dashed #b8cfb3 !important;
+  border-bottom: 3.75px dashed #b8cfb3 !important;
 }

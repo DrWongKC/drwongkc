@@ -1,5 +1,5 @@
 #work-history-wrapper {
-  border: 2.5px dashed #b8cfb3 !important;
+  border: 3.75px dashed #b8cfb3 !important;
   padding-top: 0em;
   padding-bottom: 0em;
   padding-left: 0.5em;
@@ -12,7 +12,7 @@
 }
 
 #about-wrapper {
-  border: 2.5px dashed #b8cfb3 !important;
+  border: 3.75px dashed #b8cfb3 !important;
   padding-left: 1.5em;
   padding-right: 1.5em;
   border-radius: 10px;
@@ -105,6 +105,13 @@
 
 #hero-profile-subheading {
   font-size: 1.1em;
+}
+
+#companies-header {
+  text-align: center;
+  font-size: 1.1em;
+  margin-top: 0em;
+  margin-bottom: 0em;
 }
 
 #wrapper--footer {

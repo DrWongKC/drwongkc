@@ -12,7 +12,7 @@ const Footer = () => {
         myDigitalResumeProject(📄)™
       </a>{" "}
       <span className="footer-slash">//</span> Hand-built with ♥️ by KAI
-      <span className="footer-cursor">|</span>
+      {/* <span className="footer-cursor">|</span> <- uncomment to display cursor */}
     </section>
   );
 };
