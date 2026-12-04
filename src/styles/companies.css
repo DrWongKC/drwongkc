@@ -1,0 +1,105 @@
+/* .companies-heading {
+  color: #4add82;
+  font-size: 1.5em;
+  text-align: center;
+  margin-bottom: -0.75em;
+} */
+
+.companies-container {
+  border: 2.5px dashed #b8cfb3 !important;
+  padding-top: 0em;
+  padding-bottom: 0em;
+  padding-left: 1em;
+  padding-right: 1em;
+  border-radius: 10px;
+  margin-top: 1em;
+  margin-bottom: 1em;
+  margin-left: -1.5em;
+  margin-right: -1.5em;
+}
+
+.companies-image-subheading {
+  margin-top: 0.1em;
+  color: #4add82;
+  font-size: 1.5em;
+  text-align: center;
+}
+
+.companies-image {
+  width: 100%;
+  border-radius: 5px;
+  /* box-shadow: 0 5px 10px rgba(0, 0, 0, 1); */
+  margin-top: 1em;
+}
+
+.companies-typing-container {
+  width: fit-content;
+}
+
+.companies-typing-text {
+  /* Hide the text initially */
+  overflow: visible;
+  white-space: nowrap;
+  /*border-right: 3px solid #333; /* The blinking cursor */
+  width: 0;
+
+  /* Animation is paused by default */
+  /* animation: none; */
+}
+
+/* Define the animation */
+@keyframes companies-subheading-typing {
+  to {
+    width: 62ch; /* Must match the exact number of characters in your text */
+  }
+}
+
+/* This class will be added via JavaScript when visible */
+.companies-subheading-typing-text.animate {
+  animation: companies-subheading-typing 3s steps(62) forwards;
+}
+
+/*
+.companies-container {
+  background-image: url("src/assets/images/File Explorer.png");
+  background-position: center;
+  background-repeat: no-repeat;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.company-logo-grid {
+  margin-top: 8em;
+  margin-left: 8em;
+  margin-right: 0em;
+  margin-bottom: 0em;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.company-logo-card {
+  flex: 0 0 calc((100% - 2rem) / 3);
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  place-content: center;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+.company-logo-card img {
+  margin: 0 auto;
+  width: 70%;
+  text-align: center;
+  object-fit: cover;
+  display: block;
+  background-color: rgba(255, 255, 255, 1);
+}
+
+h2 {
+  font-family: "ITC Franklin", "Franklin Gothic", "Helvetica Neue";
+  text-align: center;
+  font-size: 1.5em;
+  margin-bottom: 1em;
+  color: black;
+  background-color: rgba(255, 255, 255, 1);
+} */
