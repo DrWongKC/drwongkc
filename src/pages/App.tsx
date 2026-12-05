@@ -1,6 +1,7 @@
 import { Menu } from "antd";
 import "../styles/app.css";
 import { Routes, Route, Link, useLocation } from "react-router-dom";
+import { useState, useEffect } from "react";
 
 import Home from "./Home";
 import About from "./About";
@@ -43,6 +44,15 @@ function App() {
   const location = useLocation();
   const selectedKey = location.pathname.split("/")[1] || "drwongkc";
 
+  const [showMenu, setShowMenu] = useState(false);
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setShowMenu(true);
+    }, 5500);
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <>
       <div className="terminal-line">
@@ -52,47 +62,53 @@ function App() {
           <span className="cursor">_</span>
         </span>
       </div>
-      <div id="container--main">
-        {/* Navigation */}
-        <Menu
-          className="main-navigation"
-          mode="horizontal"
-          triggerSubMenuAction="click"
-          theme="light"
-          disabledOverflow
-          items={items}
-          selectedKeys={[selectedKey]}
-        />
-        <Menu />
-        {/* <nav>
+      {showMenu && (
+        <>
+          <div id="container--main">
+            {/* Navigation */}
+            <Menu
+              className="main-navigation"
+              mode="horizontal"
+              triggerSubMenuAction="click"
+              theme="light"
+              disabledOverflow
+              items={items}
+              selectedKeys={[selectedKey]}
+            />
+            {/* <nav>
           <Link to="/drwongkc">Home</Link> ⧸ <Link to="/about">About</Link> ⧸{" "}
           <Link to="/coding">Coding</Link> ⧸{" "}
           <Link to="/statementofconcern">SoC</Link> ⧸{" "}
           <Link to="/questionsandanswers">Q&A</Link> ⧸{" "}
           <Link to="/intellifindlaptopguide">IntelliFind</Link>
         </nav> */}
-        {/* Routes */}
-        <Routes>
-          <Route path="/drwongkc" element={<Home />} />
-          <Route path="/about" element={<About />} />
-          <Route
-            path="/professionalbiography"
-            element={<ProfessionalBiography />}
-          />
-          <Route path="/coding" element={<Coding />} />
-          <Route path="/statementofconcern" element={<StatementOfConcern />} />
-          <Route
-            path="/questionsandanswers"
-            element={<QuestionsAndAnswers />}
-          />
-          <Route
-            path="/intellifindlaptopguide"
-            element={<IntelliFindLaptopGuide />}
-          />
-          <Route path="*" element={<NoMatch />} />
-        </Routes>
-        <Footer />
-      </div>
+            {/* Routes */}
+            <Routes>
+              <Route path="/drwongkc" element={<Home />} />
+              <Route path="/about" element={<About />} />
+              <Route
+                path="/professionalbiography"
+                element={<ProfessionalBiography />}
+              />
+              <Route path="/coding" element={<Coding />} />
+              <Route
+                path="/statementofconcern"
+                element={<StatementOfConcern />}
+              />
+              <Route
+                path="/questionsandanswers"
+                element={<QuestionsAndAnswers />}
+              />
+              <Route
+                path="/intellifindlaptopguide"
+                element={<IntelliFindLaptopGuide />}
+              />
+              <Route path="*" element={<NoMatch />} />
+            </Routes>
+            <Footer />
+          </div>
+        </>
+      )}
     </>
   );
 }
