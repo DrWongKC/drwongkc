@@ -48,7 +48,7 @@ function App() {
       <div className="terminal-line">
         <span className="prompt">drwongkc@unix: ~/ </span>
         <span className="typing-text">
-          Access granted. Welcome back
+          Access granted
           <span className="cursor">_</span>
         </span>
       </div>
