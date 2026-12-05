@@ -35,7 +35,7 @@ strong,
 }
 
 a {
-  color: #764e2e;
+  color: #4f8d51;
 }
 
 a:hover {
@@ -115,6 +115,7 @@ li {
 }
 
 .terminal-line {
+  color: black;
   font-size: 1.25em;
   display: inline-flex;
   text-align: left !important;
@@ -146,13 +147,13 @@ li {
   white-space: nowrap;
   /*border-right: 3px solid #333; /* The blinking cursor */
   width: 0;
-  animation: typing 3s steps(16) forwards;
+  animation: typing 7.5s steps(29) forwards;
   /* blink 0.75s step-end infinite; */
 }
 
 @keyframes typing {
   to {
-    width: 16ch; /* Must match the exact number of characters in your text */
+    width: 29ch; /* Must match the exact number of characters in your text */
   }
 }
 

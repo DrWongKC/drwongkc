@@ -46,9 +46,9 @@ function App() {
   return (
     <>
       <div className="terminal-line">
-        <span className="prompt">[root@localhost ~]# </span>
+        <span className="prompt">drwongkc@unix: ~/ </span>
         <span className="typing-text">
-          welcome user{" :)"}
+          Access granted. Welcome back
           <span className="cursor">_</span>
         </span>
       </div>
