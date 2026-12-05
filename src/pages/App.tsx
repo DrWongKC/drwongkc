@@ -49,7 +49,7 @@ function App() {
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowMenu(true);
-    }, 4500);
+    }, 5000);
     return () => clearTimeout(timer);
   }, []);
 
