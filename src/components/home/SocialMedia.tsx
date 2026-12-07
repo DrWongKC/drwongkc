@@ -71,8 +71,8 @@ const SocialMedia = () => {
             alt="Instagram"
           />
           &nbsp;
-          <a href="https://www.instagram.com/drwongkc.y2k/" target="_blank">
-            HiFi Hobby
+          <a href="https://www.instagram.com/kaichong_wong/" target="_blank">
+            Instagram
           </a>
         </div>
       </div>
