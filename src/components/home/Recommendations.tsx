@@ -40,7 +40,6 @@ const Recommendations = (props: any) => {
 
   return (
     <section className="section--page">
-      {/* <h2>Recommendations</h2> */}
       <p>
         <em>
           While Britta and Adele offered genuine recommendations, I couldn't

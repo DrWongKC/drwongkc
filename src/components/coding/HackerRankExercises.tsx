@@ -1673,7 +1673,7 @@ export default medical_records;
                   </ul>
                 </li>
               </ol>
-              <h4>Preview</h4>
+              {/* <h4>Preview</h4>
               <div className="flex-container">
                 <div className="flex-div">
                   <h5>Before:</h5>
@@ -1694,7 +1694,7 @@ export default medical_records;
                   />
                 </div>
               </div>
-              <h4>Solution</h4>
+              <h4>Solution</h4> */}
               <>
                 <h5>Home.js</h5>
                 <SyntaxHighlighter
@@ -1765,7 +1765,7 @@ export default medical_records;
                   <li>Clear the input fields after a successful submission.</li>
                 </ul>
               </ol>
-              <h4>Preview</h4>
+              {/* <h4>Preview</h4>
               <div className="flex-container">
                 <div className="flex-div">
                   <h5>Before:</h5>
@@ -1786,7 +1786,7 @@ export default medical_records;
                   />
                 </div>
               </div>
-              <h4>Solution</h4>
+              <h4>Solution</h4> */}
               <h5>ContactForm.js</h5>
               <SyntaxHighlighter
                 language="javascript"
@@ -1856,7 +1856,7 @@ export default medical_records;
                   </li>
                 </ul>
               </ol>
-              <h4>Preview</h4>
+              {/*  <h4>Preview</h4>
               <div className="flex-container">
                 <div className="flex-div">
                   <h5>Before:</h5>
@@ -1877,7 +1877,7 @@ export default medical_records;
                   />
                 </div>
               </div>
-              <h4>Solution</h4>
+              <h4>Solution</h4> */}
               <h5>Main.js</h5>
               <SyntaxHighlighter
                 language="javascript"
@@ -1953,7 +1953,7 @@ export default medical_records;
                   Joining Date Field: Cannot be set to a date in the future.
                 </li>
               </ul>
-              <h4>Preview</h4>
+              {/* <h4>Preview</h4>
               <div className="flex-container">
                 <div className="flex-div">
                   <h5>Before:</h5>
@@ -1974,7 +1974,7 @@ export default medical_records;
                   />
                 </div>
               </div>
-              <h4>Solution</h4>
+              <h4>Solution</h4> */}
               <h5>EmployeeValidation.js</h5>
               <SyntaxHighlighter
                 language="javascript"
@@ -2012,7 +2012,7 @@ export default medical_records;
                   </li>
                 </ol>
               </ol>
-              <h4>Preview</h4>
+              {/* <h4>Preview</h4>
               <div className="flex-container">
                 <div className="flex-div">
                   <h5>Before:</h5>
@@ -2033,7 +2033,7 @@ export default medical_records;
                   />
                 </div>
               </div>
-              <h4>Solution</h4>
+              <h4>Solution</h4> */}
               <h5>ItemListManager.js</h5>
               <SyntaxHighlighter
                 language="javascript"
@@ -2100,6 +2100,7 @@ export default medical_records;
                   </li>
                 </ul>
               </ol>
+              {/* 
               <h4>Preview</h4>
               <div className="flex-container">
                 <div className="flex-div">
@@ -2121,7 +2122,7 @@ export default medical_records;
                   />
                 </div>
               </div>
-              <h4>Solution</h4>
+              <h4>Solution</h4> */}
               <h5>App.js</h5>
               <SyntaxHighlighter
                 language="javascript"
