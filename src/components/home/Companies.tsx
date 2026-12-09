@@ -6,6 +6,9 @@ import metaLogo from "../../assets/logos/Meta Logo.png";
 import ncsLogo from "../../assets/logos/NCS Logo.png";
 import maltemLogo from "../../assets/logos/Maltem Logo.png";
 import dexianLogo from "../../assets/logos/Dexian Logo.png";
+import capgeminiLogo from "../../assets/logos/Capgemini Logo.png";
+import epamLogo from "../../assets/logos/EPAM Logo.png";
+import ascensionLogo from "../../assets/logos/Ascension Logo.png";
 
 const Companies = () => {
   const LOGOS = [
@@ -38,6 +41,21 @@ const Companies = () => {
       id: 6,
       src: dexianLogo,
       alt: "Dexian Logo",
+    },
+    {
+      id: 7,
+      src: capgeminiLogo,
+      alt: "Capgemini Logo",
+    },
+    {
+      id: 8,
+      src: epamLogo,
+      alt: "EPAM Logo",
+    },
+    {
+      id: 9,
+      src: ascensionLogo,
+      alt: "Ascension Logo",
     },
   ];
 

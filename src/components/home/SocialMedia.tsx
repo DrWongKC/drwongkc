@@ -39,7 +39,7 @@ const SocialMedia = () => {
           <img
             height="19"
             width="19"
-            src="https://img.icons8.com/?size=100&id=12598&format=png&color=000000"
+            src="https://img.icons8.com/ios-filled/100/github.png"
             alt="GitHub"
             style={{
               backgroundColor: "white",
