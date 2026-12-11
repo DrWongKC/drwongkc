@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 4096 4096">
+  <defs>
+    <clipPath id="planet-clip">
+      <circle cx="2048" cy="2048" r="981" />
+    </clipPath>
+    <clipPath id="lit-clip">
+      <circle cx="1580" cy="1867" r="996" />
+    </clipPath>
+    <clipPath id="back-teal-clip">
+      <polygon points="2874,1496 2954,1432 3960,1200 3960,1864 2975,2022" />
+    </clipPath>
+    <clipPath id="front-ring-clip">
+      <polygon points="0,2872 2048,2144 2975,2022 3960,1864 3960,3200 0,3200" />
+    </clipPath>
+    <path
+      id="planet-ring"
+      fill-rule="evenodd"
+      d="M 74,2144 A 1974,450 0 1,0 4022,2144 A 1974,450 0 1,0 74,2144 Z M 678,2144 A 1370,258 0 1,0 3418,2144 A 1370,258 0 1,0 678,2144 Z"
+      transform="rotate(-19.57 2048 2144)"
+    />
+  </defs>
+
+  <!-- Back portion of the ring -->
+  <use href="#planet-ring" fill="#A3E635" />
+  <use href="#planet-ring" fill="#0F766E" clip-path="url(#back-teal-clip)" />
+
+  <!-- Planet body, shadow, and surface bands -->
+  <g clip-path="url(#planet-clip)">
+    <circle cx="2048" cy="2048" r="981" fill="#63C586" />
+    <g stroke="#45C780" stroke-linecap="round">
+      <line x1="2398" y1="1429" x2="2909" y2="1672" stroke-width="102" />
+      <line x1="1574" y1="1495" x2="1707" y2="1510" stroke-width="84" />
+      <line x1="1896" y1="1539" x2="2271" y2="1631" stroke-width="89" />
+      <line x1="1212" y1="1639" x2="1708" y2="1720" stroke-width="90" />
+      <line x1="2608" y1="2429" x2="2885" y2="2449" stroke-width="93" />
+      <line x1="1752" y1="2441" x2="1871" y2="2450" stroke-width="90" />
+      <line x1="1820" y1="2715" x2="2006" y2="2739" stroke-width="93" />
+      <line x1="2156" y1="2770" x2="2278" y2="2785" stroke-width="84" />
+    </g>
+
+    <g clip-path="url(#lit-clip)">
+      <circle cx="1580" cy="1867" r="996" fill="#FDE047" />
+      <g stroke="#A3E635" stroke-linecap="round">
+        <line x1="2398" y1="1429" x2="2909" y2="1672" stroke-width="102" />
+        <line x1="1574" y1="1495" x2="1707" y2="1510" stroke-width="84" />
+        <line x1="1896" y1="1539" x2="2271" y2="1631" stroke-width="89" />
+        <line x1="1212" y1="1639" x2="1708" y2="1720" stroke-width="90" />
+        <line x1="2608" y1="2429" x2="2885" y2="2449" stroke-width="93" />
+        <line x1="1752" y1="2441" x2="1871" y2="2450" stroke-width="90" />
+        <line x1="1820" y1="2715" x2="2006" y2="2739" stroke-width="93" />
+        <line x1="2156" y1="2770" x2="2278" y2="2785" stroke-width="84" />
+      </g>
+    </g>
+  </g>
+
+  <!-- Front portion of the ring -->
+  <use href="#planet-ring" fill="#A3E635" clip-path="url(#front-ring-clip)" />
+</svg>
