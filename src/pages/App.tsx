@@ -46,6 +46,7 @@ function App() {
 
   const [showMenu, setShowMenu] = useState(false);
 
+  // to create an effect where page unlocks after the typing of "welcome admin"
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowMenu(true);
