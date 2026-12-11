@@ -1,6 +1,10 @@
+import brittaPicture from "../assets/images/1742256016037.jpg";
+import adelePicture from "../assets/images/1680847559670.jpg";
+import norrainePicture from "../assets/images/1780559751437.png";
+
 export const recommendations = [
   {
-    picture: "https://i.postimg.cc/rFXzRkf9/1742256016037.jpg",
+    picture: brittaPicture,
     name: "Britta Mary Oblan",
     url: "https://www.linkedin.com/in/brittaoblan/",
     title: "Frontend Software Engineer",
@@ -9,7 +13,7 @@ export const recommendations = [
     text: "Kai is a fast learner and makes sure that he understands what he is trying to learn. He takes the time to reflect and makes sure he fully understands what he puts his focus into. He takes his learning at heart and not just for the sake of doing. He seeks out feedback and advice from his team and seniors on best practices to continually improve his work. He has well demonstrated his eagerness to learn and practically apply it at work that resulted with tasks delivered in a timely manner. He is very transparent and he never hesitates to seek help when needed and call out any possible delay or blockers ahead resulting in tasks and deliverables met accordingly and time-efficient. Keep up the good work and curiosity in whatever you do. Your hard work and dedication is deeply appreciated and will take you far in your career. Thank you and keep up the good work!",
   },
   {
-    picture: "https://i.postimg.cc/2jBV5676/1680847559670.jpg",
+    picture: adelePicture,
     name: "Adele Valeria",
     url: "https://www.linkedin.com/in/adelevaleria/",
     title: "Computational Immunology PhD Student",
@@ -18,7 +22,7 @@ export const recommendations = [
     text: "I worked collaboratively with Kai to develop KAI Studio, a game development startup. He communicates effectively in a timely, responsive manner. Kai did a great job bringing people on board and delegating tasks. We had some team members who did not live locally. He ensured that everyone was on the track and was making a contribution in the team. I look forward to working with Kai again in the future.",
   },
   {
-    picture: "https://i.postimg.cc/GmfcFKfV/1780559751437.jpg",
+    picture: norrainePicture,
     name: "Norraine Grace N. Diolola",
     url: "https://www.linkedin.com/in/norraine-grace-diolola-1b2b92220/",
     title: "Chemical Technician",

@@ -1,5 +1,10 @@
 import "../styles/about.css";
 
+import aboutMePicOne from "../assets/images/KAI_6527.jpg";
+import aboutMePicTwo from "../assets/images/KAI_0944.jpg";
+import aboutMePicThree from "../assets/images/KAI_4832.jpg";
+import aboutMePicFour from "../assets/images/KAI_1686.jpg";
+
 import YouTube from "react-youtube";
 
 export default function About() {
@@ -23,13 +28,7 @@ export default function About() {
         <em>dropping a few photos & a video here and there at random . . .</em>
       </p>
       <div id="about-wrapper">
-        <img
-          id="about-me-pic-one"
-          // src="https://i.postimg.cc/52rXXdxG/About-Page-1.jpg"
-          // src="https://i.postimg.cc/J42rqN92/About-Page-3.jpg"
-          src="https://i.postimg.cc/ZRfrcVTc/KAI-6527.jpg"
-          // src="https://i.postimg.cc/rFSDz1YG/signal-2026-11-14-10-48-47-175.jpg"
-        />
+        <img id="about-me-pic-one" src={aboutMePicOne} />
         <p>
           Hii, I'm Kai Chong. Welcome to my spot of the web where I share about
           my professional experience and achievements to you. I was on a
@@ -58,10 +57,7 @@ export default function About() {
           with friends to catch-up on each other's lives.
         </p>
         <p id="about-me-transition-text-divider">﹏𓊝﹏𓂁﹏</p>
-        <img
-          id="about-me-pic-two"
-          src="https://i.postimg.cc/267jFPD2/About-Page-2.jpg"
-        />
+        <img id="about-me-pic-two" src={aboutMePicTwo} />
         <p id="about-me-transition-text">
           but enough about me personally,
           <br /> now let me tell you why I chose to devote my entire life
@@ -97,12 +93,7 @@ export default function About() {
           own laptop that I was able to start programming and invest more time
           being on the Internet.
         </p>
-        <img
-          id="about-me-pic-three"
-          // src="https://i.postimg.cc/J42rqN92/About-Page-3.jpg"
-          src="https://i.postimg.cc/fyT8WVL3/KAI-7394-2.jpg"
-          // src="https://i.postimg.cc/mDvrgkYj/PXL-20260510-062718607.jpg"
-        />
+        <img id="about-me-pic-three" src={aboutMePicThree} />
         <p>
           I had used computers before but the first computer that I could call
           my own was an Apple MacBook Pro. It was an operating system based off
@@ -169,12 +160,7 @@ export default function About() {
           companies like Bytedance and other startups, while I discovered an
           opportunity to work with Accenture as a full-time permanent staff.
         </p>
-        <img
-          id="about-me-pic-four"
-          // src="https://i.postimg.cc/q78p49gD/About-Page-4.jpg"
-          // src="https://i.postimg.cc/52rXXdxG/About-Page-1.jpg"
-          src="https://i.postimg.cc/mkHSVJmC/KAI-1686.jpg"
-        />
+        <img id="about-me-pic-four" src={aboutMePicFour} />
         <p>
           Accenture became the best thing to me as I learnt so much from
           back-end programming to Identity Access Management Systems

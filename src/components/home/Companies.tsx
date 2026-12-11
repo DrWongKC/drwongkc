@@ -1,43 +1,61 @@
 import "../../styles/companies.css";
 
+import accentureLogo from "../../assets/logos/Accenture Logo.png";
+import byteDanceLogo from "../../assets/logos/ByteDance Logo.png";
+import metaLogo from "../../assets/logos/Meta Logo.png";
+import ncsLogo from "../../assets/logos/NCS Logo.png";
+import maltemLogo from "../../assets/logos/Maltem Logo.png";
+import dexianLogo from "../../assets/logos/Dexian Logo.png";
+import capgeminiLogo from "../../assets/logos/Capgemini Logo.png";
+import epamLogo from "../../assets/logos/EPAM Logo.png";
+import ascendionLogo from "../../assets/logos/Ascendion Logo.png";
+
 const Companies = () => {
   const LOGOS = [
     {
       id: 1,
-      // src: "src/assets/logos/Accenture Logo.png",
-      src: "https://i.postimg.cc/3rn27hQ4/Accenture-Logo.png",
+      src: accentureLogo,
       alt: "Accenture Logo",
     },
     {
       id: 2,
-      // src: "src/assets/logos/ByteDance Logo.png",
-      src: "https://i.postimg.cc/nzVMwsrt/Byte-Dance-Logo.png",
+      src: byteDanceLogo,
       alt: "ByteDance Logo",
     },
     {
       id: 3,
-      // src: "src/assets/logos/Meta Logo.png",
-      src: "https://i.postimg.cc/W1ndm6pM/Meta-Logo.png",
+      src: metaLogo,
       alt: "Meta Logo",
     },
     {
       id: 4,
-      // src: "src/assets/logos/NCS Logo.png",
-      src: "https://i.postimg.cc/d0ftn5b7/NCS-Logo.png",
+      src: ncsLogo,
       alt: "NCS Logo",
     },
     {
       id: 5,
-
-      // src: "src/assets/logos/Maltem Logo.png",
-      src: "https://i.postimg.cc/PqCdLmCf/Maltem-Logo.png",
+      src: maltemLogo,
       alt: "Maltem Logo",
     },
     {
       id: 6,
-      // src: "src/assets/logos/Dexian Logo.png",
-      src: "https://i.postimg.cc/P5xjcmz3/Dexian-Logo.png",
+      src: dexianLogo,
       alt: "Dexian Logo",
+    },
+    {
+      id: 7,
+      src: epamLogo,
+      alt: "EPAM Logo",
+    },
+    {
+      id: 8,
+      src: ascendionLogo,
+      alt: "Ascendion Logo",
+    },
+    {
+      id: 9,
+      src: capgeminiLogo,
+      alt: "Capgemini Logo",
     },
   ];
 

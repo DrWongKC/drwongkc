@@ -1,7 +1,9 @@
+import profilePic from "../../assets/images/KAI_2459.jpg";
+
 const Hero = () => {
   return (
     <section id="wrapper--hero" className="section--page">
-      <img id="profile-pic" src="https://i.postimg.cc/Y92TxR3f/KAI-2459.jpg" />
+      <img id="profile-pic" src={profilePic} />
       <div>
         <h1 id="user-name">Wong Kai Chong (黄恺聪)</h1>
         <div id="profile-subheading">

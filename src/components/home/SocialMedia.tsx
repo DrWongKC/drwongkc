@@ -21,7 +21,7 @@ const SocialMedia = () => {
             src="https://img.icons8.com/?size=100&id=RUIFhdJm8fbJ&format=png&color=000000"
           />
           &nbsp;
-          <a href="mailto:">kai_wong[at]outlook[at]com</a>
+          <a>kai_wong[at]outlook[at]com</a>
         </div>
         <div id="social--link">
           <img
@@ -39,7 +39,7 @@ const SocialMedia = () => {
           <img
             height="19"
             width="19"
-            src="https://img.icons8.com/?size=100&id=12598&format=png&color=000000"
+            src="https://img.icons8.com/ios-filled/100/github.png"
             alt="GitHub"
             style={{
               backgroundColor: "white",
@@ -71,8 +71,8 @@ const SocialMedia = () => {
             alt="Instagram"
           />
           &nbsp;
-          <a href="https://www.instagram.com/drwongkc.y2k/" target="_blank">
-            HiFi Hobby
+          <a href="https://www.instagram.com/kaichong_wong/" target="_blank">
+            Instagram
           </a>
         </div>
       </div>
