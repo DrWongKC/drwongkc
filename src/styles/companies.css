@@ -1,19 +1,19 @@
 .companies-container {
-  border-radius: 10px;
   margin-top: -2em;
   margin-bottom: 1em;
   margin-left: -4em;
   margin-right: -4em;
 }
 
-@media (max-width: 900px) {
+@media (max-width: 1000px) {
   .companies-container {
-    margin-left: -2em;
-    margin-right: -2em;
+    margin-top: 0em;
+    margin-left: -1.5em;
+    margin-right: -1.5em;
   }
 }
 
-@media (max-width: 500px) {
+@media (max-width: 580px) {
   .companies-container {
     margin-left: -1em;
     margin-right: -1em;
@@ -35,7 +35,7 @@
 
 .company-logo-card img {
   margin: 0 auto;
-  width: 70%;
+  width: 75%;
   text-align: center;
   object-fit: cover;
   display: block;

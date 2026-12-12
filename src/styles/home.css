@@ -1,3 +1,7 @@
+#main-container {
+  padding: 0.1em;
+}
+
 #work-history-wrapper {
   border: 3.75px dashed #b8cfb3 !important;
   padding-top: 0em;
@@ -41,15 +45,15 @@
 }
 
 .image {
-  max-width: 30%;
-  min-width: 200px;
+  max-width: 35%;
+  min-width: 210px;
   border-radius: 6.75px;
   padding: 1.75px;
   margin-right: 15px;
 }
 
-@media (max-width: 700px) {
-  /* CSS that should be displayed if width is equal to or less than 800px goes here */
+@media (max-width: 800px) {
+  /* CSS that should be displayed if width is equal to or less than 700px goes here */
   .recommendation {
     display: block;
     padding: 25px;
@@ -59,8 +63,7 @@
   }
 
   .image {
-    max-width: 30%;
-    min-width: 200px;
+    float: left;
     border-radius: 6.75px;
     padding: 3px;
     margin-right: 10px;
@@ -68,6 +71,16 @@
 
   .work-history-table {
     display: none;
+  }
+}
+
+@media (max-width: 580px) {
+  /* CSS that should be displayed if width is equal to or less than 400px goes here */
+  .image {
+    float: none;
+    border-radius: 6.75px;
+    padding: 3px;
+    margin-right: 10px;
   }
 }
 
@@ -105,6 +118,7 @@
 
 #hero-profile-subheading {
   font-size: 1.1em;
+  color: black;
 }
 
 #companies-header {
@@ -154,15 +168,51 @@ a {
 }
 
 #user-name {
-  font-size: 3.1em;
+  text-align: left;
+  font-size: 3em;
 }
 
 #profile-subheading {
-  font-size: 1.35em;
+  text-align: left;
+  font-size: 1.4em;
 }
 
 #profile-sub-sub-heading {
   font-size: 1.1em;
+}
+
+@media (max-width: 900px) {
+  #user-name {
+    font-size: 2.6em;
+  }
+
+  #profile-subheading {
+    font-size: 1.2em;
+  }
+
+  #profile-sub-sub-heading {
+    font-size: 1.1em;
+  }
+
+  .no-break {
+    white-space: nowrap;
+  }
+}
+
+@media (max-width: 600px) {
+  #user-name {
+    text-align: center;
+    font-size: 2.375em;
+  }
+
+  #profile-subheading {
+    text-align: center;
+    font-size: 1.1em;
+  }
+
+  #profile-sub-sub-heading {
+    font-size: 1.1em;
+  }
 }
 
 #socials--list {

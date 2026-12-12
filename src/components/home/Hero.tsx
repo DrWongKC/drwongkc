@@ -5,13 +5,17 @@ const Hero = () => {
     <section id="wrapper--hero" className="section--page">
       <img id="profile-pic" src={profilePic} />
       <div>
-        <h1 id="user-name">Wong Kai Chong (黄恺聪)</h1>
+        <h1 id="user-name">
+          <span className="no-break">WONG, Kai Chong</span>{" "}
+          <span className="no-break">(黄恺聪)</span>
+        </h1>
         <div id="profile-subheading">
           <span>
-            🧑‍💻&nbsp;
-            <em id="hero-profile-subheading">
-              AI-Amplified ReactJS Frontend Software Engineer
-            </em>
+            🧑🏻‍💻&nbsp;
+            <span id="hero-profile-subheading">
+              <span className="no-break">AI-Amplified ReactJS</span>{" "}
+              <span className="no-break">Frontend Software Engineer</span>
+            </span>
           </span>
           <br />
         </div>

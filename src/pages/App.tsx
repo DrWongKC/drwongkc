@@ -73,7 +73,7 @@ function App() {
   }, []);
 
   return (
-    <>
+    <div className="main-container">
       <div className="terminal-line">
         <span className="prompt">drwongkc@unix: ~/ </span>
         <span className="typing-text">
@@ -132,7 +132,7 @@ function App() {
           </div>
         </>
       )}
-    </>
+    </div>
   );
 }
 
