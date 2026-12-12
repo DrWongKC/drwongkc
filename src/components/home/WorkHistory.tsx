@@ -70,28 +70,27 @@ const WorkHistory = () => {
           </p>
           <span className="highlight">Responsibilities:</span>
           <div>
-            <b>Architecture & Component Engineering:</b> Architected reusable
-            and modular React & TypeScript components, accelerating rollout
+            <b>Architecture & Component Engineering:</b> Focused on building
+            reusable UI components in React and TypeScript, accelerating rollout
             cycles across enterprise projects while ensuring strict visual and
             functional consistency.
             <br />
             <br />
-            <b>Performance & State Optimization:</b> Streamlined client-side
-            state management and front-end data layer interactions to
-            significantly reduce render bottlenecks and dynamic UI latency
-            across complex workflows.
+            <b>Performance & State Optimization:</b> Improved client-side state
+            management and front-end data layer flow to cut unnecessary
+            re-renders and keep dynamic UI updates responsive across complex
+            workflows.
             <br />
             <br />
-            <b>Design System & UI Standards:</b> Standardized UI integrations by
-            translating design mockups into reusable production components,
-            streamlining design-to-dev handoffs and ensuring responsive web
-            interfaces.
+            <b>Design System & UI Standards:</b> Translated design mockups into
+            reusable, responsive React components to standardize UI patterns
+            across web interfaces and streamline design-to-dev handoffs.
             <br />
             <br />
             <b>Cross-Functional Collaboration:</b> Partnered closely with
             backend engineers, UX designers, and product stakeholders to
-            translate business requirements into seamless, intuitive single-page
-            applications.
+            translate business requirements into cohesive, single-page
+            applications built with React, TypeScript, and HTML & CSS.
             <br />
             <br />
             <i>
@@ -213,16 +212,18 @@ const WorkHistory = () => {
         <span className="highlight">Responsibilities:</span>
         <ul>
           <li>
-            Built advanced data filtering and features for an internal web tool,
-            cutting data lookup and analysis time.
+            Built advanced data filtering and interactive features for an
+            internal Angular web tool using JavaScript, HTML & CSS, cutting data
+            lookup and analysis time.
           </li>
           <li>
-            Upgraded core internal tool functionality, significantly boosting
+            Upgraded core internal tool functionality by building reusable UI
+            components and implementing UI testing, significantly boosting
             system stability and team efficiency.
           </li>
           <li>
-            Created client-facing analytics reports that delivered actionable HR
-            insights and improved performance tracking.
+            Created client-facing analytics reports using Python, delivering
+            actionable HR insights and improved performance tracking.
           </li>
         </ul>
         <span className="highlight">Skills:</span>
@@ -322,8 +323,9 @@ const WorkHistory = () => {
             the UOB TMRW (Mighty) app, improving user onboarding and support.
           </li>
           <li>
-            Built real-time price indicators using React Native, delivering
-            dynamic market updates directly to users.
+            Built reusable TypeScript and React Native UI components for
+            real-time price indicators and validated interface behaviour through
+            UI testing to ensure reliable live market updates.
           </li>
         </ul>
       </div>
