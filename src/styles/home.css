@@ -116,11 +116,6 @@
   gap: 2em;
 }
 
-#hero-profile-subheading {
-  font-size: 1.1em;
-  color: black;
-}
-
 #companies-header {
   text-align: center;
   font-size: 1.1em;
@@ -154,27 +149,27 @@ a {
 }
 
 #user-name {
-  font-size: 45px;
-  line-height: 1em;
-  margin-top: 0%;
-  margin-bottom: 0%;
+  text-align: left;
+  font-size: 3.085em;
+  margin-top: 0px;
+  margin-bottom: 0px;
 }
 
 #profile-pic {
+  margin-top: 1.5em;
   width: 200px;
-  /* height: 190px; */
   object-fit: cover;
-  border-radius: 10px;
-}
-
-#user-name {
-  text-align: left;
-  font-size: 3em;
+  border-radius: 50%;
 }
 
 #profile-subheading {
   text-align: left;
   font-size: 1.4em;
+}
+
+#hero-profile-subheading {
+  color: #adc8a8;
+  font-size: 1.1em;
 }
 
 #profile-sub-sub-heading {
@@ -183,11 +178,11 @@ a {
 
 @media (max-width: 900px) {
   #user-name {
-    font-size: 2.6em;
+    font-size: 2.4em;
   }
 
   #profile-subheading {
-    font-size: 1.2em;
+    font-size: 1.1em;
   }
 
   #profile-sub-sub-heading {
