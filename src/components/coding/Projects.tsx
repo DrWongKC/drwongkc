@@ -1,7 +1,7 @@
 const Projects = () => {
   return (
     <>
-      <h2 className="heading">Software Projects</h2>
+      <h2 className="heading">Active Projects</h2>
       <div id="projects-wrapper">
         <h3 className="sub-heading">Priority 1: HiFiAsia.net</h3>
         <p>
@@ -33,7 +33,7 @@ const Projects = () => {
             title="HiFiAsia.net"
             width="100%"
             height="500"
-            loading="lazy"
+            loading="eager"
             referrerPolicy="no-referrer"
           ></iframe>
         </p>
@@ -77,7 +77,7 @@ const Projects = () => {
             title="Yishun.asia"
             width="100%"
             height="600"
-            loading="lazy"
+            loading="eager"
             referrerPolicy="no-referrer"
           ></iframe>
         </p>
