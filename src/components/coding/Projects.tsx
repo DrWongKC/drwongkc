@@ -32,7 +32,7 @@ const Projects = () => {
             src="https://www.hifiasia.net/"
             title="HiFiAsia.net"
             width="100%"
-            height="500"
+            height="600"
             loading="eager"
             referrerPolicy="no-referrer"
           ></iframe>
