@@ -5,12 +5,22 @@
 
 .sub-heading {
   font-size: 25px;
+  margin-bottom: -1em;
 }
 
 .paragraph {
   text-align: justify;
   font-size: 16px;
   line-height: 1.5em;
+}
+
+#projects-wrapper {
+  border: 3.75px dashed #b8cfb3 !important;
+  padding-left: 1.5em;
+  padding-right: 1.5em;
+  border-radius: 10px;
+  margin-left: -1.5em;
+  margin-right: -1.5em;
 }
 
 .flex-container {
