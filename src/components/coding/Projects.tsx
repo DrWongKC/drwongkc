@@ -36,6 +36,11 @@ const Projects = () => {
             loading="eager"
             referrerPolicy="no-referrer"
           ></iframe>
+          <p className="foot-note">
+            <em>
+              AI and human expertise were used to develop this software product.
+            </em>
+          </p>
         </p>
         <hr
           style={{
@@ -80,6 +85,11 @@ const Projects = () => {
             loading="eager"
             referrerPolicy="no-referrer"
           ></iframe>
+          <p className="foot-note">
+            <em>
+              AI and human expertise were used to develop this software product.
+            </em>
+          </p>
         </p>
       </div>
     </>

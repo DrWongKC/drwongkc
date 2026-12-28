@@ -45,3 +45,8 @@
 .ant-collapse {
   background-color: transparent; /* or transparent */
 }
+
+.foot-note {
+  text-align: center;
+  font-size: 0.75em;
+}
