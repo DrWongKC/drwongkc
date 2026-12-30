@@ -70,7 +70,7 @@ function App() {
     }
   }, [selectedKey]);
 
-  // to create an effect where page unlocks after the typing of "welcome admin"
+  // to create an effect where page unlocks after the typing of text
   useEffect(() => {
     const timer = setTimeout(() => {
       setShowMenu(true);
@@ -83,7 +83,7 @@ function App() {
       <div className="terminal-line">
         <span className="prompt">drwongkc@unix: ~/ </span>
         <span className="typing-text">
-          Welcome admin
+          Hi!! Welcome :)
           <span className="cursor">_</span>
         </span>
       </div>

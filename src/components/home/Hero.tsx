@@ -27,8 +27,7 @@ const Hero = () => {
             Software Engineer and former Programming Educator who loves breaking
             down complex ideas and sharing knowledge across schools and
             communities. When I'm not coding, you'll find me traveling,
-            capturing moments through photography, or refining my hi-fi audio
-            setup.
+            capturing moments through photography, or refining my HiFi setup.
           </span>
         </div>
       </div>

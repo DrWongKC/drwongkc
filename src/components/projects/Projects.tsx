@@ -5,9 +5,9 @@ const Projects = () => {
       {/* <div id="projects-wrapper"> */}
       <h3 className="sub-heading">HiFiAsia.net</h3>
       <p>
-        <strong>Current Status:</strong> Still in Development
+        <strong>Current Project Status:</strong> Still in Development
         <br />
-        <strong>AI-Amplified?</strong> Yes
+        <strong>AI-Amplified Development?</strong> Yes
       </p>
       <div>
         <img
@@ -73,11 +73,11 @@ const Projects = () => {
         }}
       /> */}
       <p>
-        <h3 className="sub-heading">Priority 2: Yishun.asia</h3>
+        <h3 className="sub-heading">Yishun.asia</h3>
         <p>
-          <strong>Current Status:</strong> Development Paused
+          <strong>Current Project Status:</strong> Still in Development
           <br />
-          <strong>AI-Amplified?</strong> Yes
+          <strong>AI-Amplified Development?</strong> Yes
         </p>
         <img
           height="19"

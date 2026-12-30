@@ -60,9 +60,9 @@ hr {
 .ant-menu.main-navigation {
   background: none;
   font-size: 2em;
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(4, max-content);
   justify-content: center;
-  flex-wrap: wrap;
   gap: 12px;
   padding: 6px 0;
   border-bottom: none !important;
@@ -162,13 +162,13 @@ li {
   white-space: nowrap;
   /*border-right: 3px solid #333; /* The blinking cursor */
   width: 0;
-  animation: typing 4s steps(14) forwards;
+  animation: typing 4s steps(16) forwards;
   /* blink 0.75s step-end infinite; */
 }
 
 @keyframes typing {
   to {
-    width: 14ch; /* Must match the exact number of characters in your text */
+    width: 16ch; /* Must match the exact number of characters in your text */
   }
 }
 
@@ -193,9 +193,26 @@ li {
   margin: 0 !important;
   line-height: 1.5em;
   height: auto;
+  text-align: center;
+  white-space: nowrap;
   box-shadow: 0 3px 0 #b8cfb3;
-  transition: background-color 0.15s ease, border-color 0.15s ease,
-    box-shadow 0.1s ease, transform 0.1s ease;
+  transition:
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    box-shadow 0.1s ease,
+    transform 0.1s ease;
+}
+
+@media (max-width: 800px) {
+  .ant-menu.main-navigation {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    font-size: 1.6em;
+    gap: 10px;
+  }
+
+  .ant-menu.main-navigation > .ant-menu-item {
+    padding: 0 0.4em !important;
+  }
 }
 
 .ant-menu.main-navigation > .ant-menu-item a {
