@@ -257,20 +257,22 @@
 }
 
 .wh-tag {
-  font-size: 0.88em;
+  font-size: 0.84em;
   line-height: 1.25;
-  padding: 0.1em 0.5em;
-  border: 1px solid #b8cfb3;
+  padding: 0.12em 0.52em;
+  border: 1px solid #c3d8be;
+  border-left: 1.5px solid #4f8d51;
   border-radius: 4px;
-  background-color: #f7faf6;
+  background-color: #ffffff;
   color: #2c2c2c;
 }
 
 .wh-tag--plain {
   background-color: #ffffff;
-  border-color: #d7e4d3;
+  border: 1px solid #d7e4d3;
   color: #5f5f5f;
   font-size: 0.82em;
+  padding: 0.1em 0.5em;
 }
 
 .wh-ledger-progress {

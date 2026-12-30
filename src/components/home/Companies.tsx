@@ -73,8 +73,11 @@ const Companies = () => {
           ))}
         </div>
         <h5 id="companies-header">
-          {">"}these are some companies that have taken an interest in my
-          profile<span className="companies-cursor">_</span>
+          {">"}these are some companies that have taken{" "}
+          <span className="no-break">
+            an interest in my profile
+            <span className="companies-cursor">_</span>
+          </span>
         </h5>
       </div>
     </section>
