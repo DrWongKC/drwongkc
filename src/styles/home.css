@@ -438,16 +438,6 @@
   line-height: 1.5;
 }
 
-.rec-quote-mark {
-  position: absolute;
-  left: 0.3em;
-  top: -0.05em;
-  font-size: 2em;
-  line-height: 1;
-  color: #b8cfb3;
-  font-family: Georgia, serif;
-}
-
 @media (max-width: 640px) {
   #recommendations-wrapper {
     margin-left: 0;

@@ -58,12 +58,7 @@ const Recommendations = ({ recommendation }: RecommendationsProps) => {
               </div>
             </div>
 
-            <blockquote className="rec-quote">
-              <span className="rec-quote-mark" aria-hidden="true">
-                &ldquo;
-              </span>
-              {item.text}
-            </blockquote>
+            <blockquote className="rec-quote">{item.text}</blockquote>
           </article>
         ))}
       </div>
