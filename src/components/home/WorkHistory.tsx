@@ -241,7 +241,7 @@ const workEntries: WorkEntry[] = [
   {
     id: "grabjobs",
     icon: "💼",
-    title: "Full-stack Software Engineering Intern",
+    title: "Full-Stack Development Intern",
     company: "GrabJobs",
     period: "Jan 2020 – Apr 2020",
     bullets: [
@@ -302,8 +302,8 @@ const workEntries: WorkEntry[] = [
   {
     id: "uob",
     icon: "💼",
-    title: "React Native Mobile App Development Intern",
-    company: "United Overseas Bank Limited (UOB)",
+    title: "Mobile Development Intern",
+    company: "United Overseas Bank (UOB)",
     period: "Oct 2017 – Feb 2018",
     bullets: [
       "Authored comprehensive user guides and technical documentation for the UOB TMRW (Mighty) app, improving user onboarding and support.",
