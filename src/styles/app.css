@@ -63,6 +63,9 @@ hr {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
+  gap: 12px;
+  padding: 6px 0;
+  border-bottom: none !important;
 }
 
 .ant-menu.main-navigation::before,
@@ -169,21 +172,10 @@ li {
   }
 }
 
-/* Base ::after state so transitions start from dashed, not solid */
-.ant-menu-horizontal > .ant-menu-item::after,
-.ant-menu-horizontal > .ant-menu-submenu::after {
-  background: transparent !important;
-  height: 0 !important;
-  border-bottom: 3.75px dashed transparent !important;
-}
-
-/* Change the bottom selector bar color in horizontal mode */
-.ant-menu-horizontal > .ant-menu-item-selected::after,
-.ant-menu-horizontal > .ant-menu-submenu-selected::after {
-  border-bottom-color: #b8cfb3 !important;
-  border-bottom-width: 3.75px !important;
-  border-bottom-style: dashed !important;
-  height: 0 !important;
+/* Hide default Ant Design bottom selector bar */
+.ant-menu.main-navigation > .ant-menu-item::after,
+.ant-menu.main-navigation > .ant-menu-submenu::after {
+  display: none !important;
 }
 
 /* Change the font size and hide the bottom border of the horizontal menu */
@@ -192,15 +184,44 @@ li {
   border-bottom: none !important;
 }
 
-.ant-menu-horizontal > .ant-menu-item:hover::after,
-.ant-menu-horizontal > .ant-menu-submenu:hover::after {
-  border-bottom-color: #b8cfb3 !important;
-  border-bottom-width: 3.75px !important;
-  border-bottom-style: dashed !important;
-  height: 0 !important;
+/* Style navigation items as retro buttons */
+.ant-menu.main-navigation > .ant-menu-item {
+  background-color: #f7faf6;
+  border: 2px solid #b8cfb3;
+  border-radius: 8px;
+  padding: 0 0.6em !important;
+  margin: 0 !important;
+  line-height: 1.5em;
+  height: auto;
+  box-shadow: 0 3px 0 #b8cfb3;
+  transition: background-color 0.15s ease, border-color 0.15s ease,
+    box-shadow 0.1s ease, transform 0.1s ease;
 }
 
-/* Make the selected menu text black */
+.ant-menu.main-navigation > .ant-menu-item a {
+  text-decoration: none !important;
+}
+
+.ant-menu.main-navigation > .ant-menu-item:hover {
+  background-color: #eaf2e7 !important;
+  border-color: #4f8d51;
+  box-shadow: 0 3px 0 #4f8d51;
+}
+
+.ant-menu.main-navigation > .ant-menu-item:active {
+  transform: translateY(2px);
+  box-shadow: 0 1px 0 #4f8d51;
+}
+
+/* Make the selected menu button stand out */
+.ant-menu.main-navigation > .ant-menu-item-selected,
+.ant-menu.main-navigation > .ant-menu-item-selected:hover {
+  background-color: #b8cfb3 !important;
+  border-color: #4f8d51;
+  box-shadow: 0 2px 0 #4f8d51;
+  transform: translateY(1px);
+}
+
 .ant-menu-horizontal > .ant-menu-item-selected,
 .ant-menu-horizontal > .ant-menu-item-selected a,
 .ant-menu-horizontal > .ant-menu-item-selected a:hover,
