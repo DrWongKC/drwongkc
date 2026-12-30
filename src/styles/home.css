@@ -473,7 +473,6 @@
 }
 
 @media (max-width: 800px) {
-  /* CSS that should be displayed if width is equal to or less than 700px goes here */
   .recommendation {
     display: block;
     padding: 25px;
@@ -495,7 +494,6 @@
 }
 
 @media (max-width: 580px) {
-  /* CSS that should be displayed if width is equal to or less than 400px goes here */
   .image {
     float: none;
     border-radius: 6.75px;
@@ -708,8 +706,8 @@ a {
   #work-history-wrapper {
     margin-top: 4em;
     margin-bottom: -3em;
-    margin-left: 0;
-    margin-right: 0;
+    margin-left: -1.5em;
+    margin-right: -1.5em;
     padding: 1.1em 1em;
   }
 
