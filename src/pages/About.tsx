@@ -9,8 +9,8 @@ import YouTube from "react-youtube";
 
 export default function About() {
   const opts = {
-    height: "390",
-    width: "640",
+    height: "100%",
+    width: "100%",
     playerVars: {
       // https://developers.google.com/youtube/player_parameters
       autoplay: 1,
@@ -127,7 +127,9 @@ export default function About() {
           of months. They were insistent I work on the motivational postcards
           despite me trying to explain to them that it’s not going to work out.
         </p>
-        <YouTube videoId="gEFOBf0yPUM" id="about-me-video-one" opts={opts} />
+        <div className="about-video-frame">
+          <YouTube videoId="gEFOBf0yPUM" id="about-me-video-one" opts={opts} />
+        </div>
         <p>
           Later, I found EAT Launchpad. This startup isn’t about food, but stood
           for Educate, Act, and Transform (E.A.T), and I joined them as a

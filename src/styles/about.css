@@ -39,11 +39,22 @@
   border-radius: 1em;
 }
 
-#about-me-video-one {
-  margin: auto;
-  display: block;
-  border-radius: 1em;
+.about-video-frame {
+  position: relative;
   width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 0.5em;
+  overflow: hidden;
+  margin: 1em auto;
+}
+
+#about-me-video-one,
+.about-video-frame iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
 }
 
 #about-me-pic-four {
