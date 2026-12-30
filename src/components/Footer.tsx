@@ -27,7 +27,8 @@ const Footer = () => {
       >
         myDigitalResumeProject(📄)™
       </a>{" "}
-      <span className="footer-slash">//</span> built with ♥️ by ᴋᴀɪ(🛸)
+      <span className="footer-slash">//</span> AI-Amplified building with ♥️ by
+      ᴋᴀɪ(🛸)
       <span style={{ fontFamily: "Arial, Helvetica, sans-serif" }}>™</span>
       {/* <span className="footer-cursor">|</span> <- uncomment to display cursor */}
     </section>
