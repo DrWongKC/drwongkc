@@ -157,6 +157,7 @@ a {
 
 #profile-pic {
   margin-top: 1.5em;
+  height: 310px;
   width: 200px;
   object-fit: cover;
   border-radius: 25px;

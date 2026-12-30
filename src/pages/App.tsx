@@ -9,6 +9,7 @@ const routeLoaders = {
   drwongkc: () => import("./Home"),
   about: () => import("./About"),
   professionalbiography: () => import("./ProfessionalBiography"),
+  portfolio: () => import("./Portfolio"),
   coding: () => import("./Coding"),
   statementofconcern: () => import("./StatementOfConcern"),
   questionsandanswers: () => import("./QuestionsAndAnswers"),
@@ -18,6 +19,7 @@ const routeLoaders = {
 const Home = lazy(routeLoaders.drwongkc);
 const About = lazy(routeLoaders.about);
 const ProfessionalBiography = lazy(routeLoaders.professionalbiography);
+const Portfolio = lazy(routeLoaders.portfolio);
 const Coding = lazy(routeLoaders.coding);
 const StatementOfConcern = lazy(routeLoaders.statementofconcern);
 const QuestionsAndAnswers = lazy(routeLoaders.questionsandanswers);
@@ -27,19 +29,23 @@ const NoMatch = lazy(() => import("./NoMatch"));
 const items = [
   {
     key: "drwongkc",
-    label: <Link to="/drwongkc">Home</Link>,
+    label: <Link to="/drwongkc">Home(📄)™</Link>,
   },
   {
     key: "about",
-    label: <Link to="/about">About</Link>,
+    label: <Link to="/about">About(🧑🏻‍💻)™</Link>,
   },
   /* {
     key: "professionalbiography",
     label: <Link to="/professionalbiography">Wiki</Link>,
   }, */
   {
+    key: "portfolio",
+    label: <Link to="/portfolio">Portfolio</Link>,
+  },
+  {
     key: "coding",
-    label: <Link to="/coding">Coding</Link>,
+    label: <Link to="/coding">HackerRank</Link>,
   } /* 
   {
     key: "statementofconcern",
@@ -112,6 +118,7 @@ function App() {
                   path="/professionalbiography"
                   element={<ProfessionalBiography />}
                 />
+                <Route path="/portfolio" element={<Portfolio />} />
                 <Route path="/coding" element={<Coding />} />
                 <Route
                   path="/statementofconcern"

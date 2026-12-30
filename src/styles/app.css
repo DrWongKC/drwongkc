@@ -57,9 +57,17 @@ hr {
   border-top: 1px dashed #2f5313;
 }
 
-.main-navigation {
+.ant-menu.main-navigation {
   background: none;
-  font-size: 1.5em;
+  font-size: 2em;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ant-menu.main-navigation::before,
+.ant-menu.main-navigation::after {
+  display: none;
 }
 
 #container--main {

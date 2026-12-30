@@ -1,11 +1,13 @@
 const Projects = () => {
   return (
     <>
-      <h2 className="heading">Active Projects</h2>
+      {/* <h2 className="heading">Projects</h2> */}
       {/* <div id="projects-wrapper"> */}
       <h3 className="sub-heading">HiFiAsia.net</h3>
       <p>
-        <strong>Status:</strong> Still in Development
+        <strong>Current Status:</strong> Still in Development
+        <br />
+        <strong>AI-Amplified?</strong> Yes
       </p>
       <div>
         <img
@@ -73,7 +75,9 @@ const Projects = () => {
       <p>
         <h3 className="sub-heading">Priority 2: Yishun.asia</h3>
         <p>
-          <strong>Status:</strong> Still in Development
+          <strong>Current Status:</strong> Development Paused
+          <br />
+          <strong>AI-Amplified?</strong> Yes
         </p>
         <img
           height="19"
