@@ -711,6 +711,7 @@ a {
 
   #wrapper--hero {
     flex-direction: column;
+    margin-top: -1em;
   }
 }
 
