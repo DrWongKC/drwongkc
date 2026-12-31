@@ -5,9 +5,9 @@ const Projects = () => {
       {/* <div id="projects-wrapper"> */}
       <h3 className="sub-heading">HiFiAsia.net</h3>
       <p>
-        <strong>Current Project Status:</strong> Still in Development
-        <br />
         <strong>AI-Amplified Development?</strong> Yes
+        <br />
+        <strong>Current Stage:</strong> Alpha (behaviour may break)
       </p>
       <div>
         <img
@@ -75,9 +75,9 @@ const Projects = () => {
       <p>
         <h3 className="sub-heading">Yishun.asia</h3>
         <p>
-          <strong>Current Project Status:</strong> Still in Development
-          <br />
           <strong>AI-Amplified Development?</strong> Yes
+          <br />
+          <strong>Current Stage:</strong> Alpha (behaviour may break)
         </p>
         <img
           height="19"
@@ -109,7 +109,7 @@ const Projects = () => {
             <span className="project-iframe-url">https://www.yishun.asia/</span>
             <a
               className="project-iframe-link"
-              href="https://yishunasia.netlify.app/"
+              href="https://www.yishun.asia/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -118,7 +118,7 @@ const Projects = () => {
           </div>
           <iframe
             className="project-iframe"
-            src="https://yishunasia.netlify.app/"
+            src="https://www.yishun.asia/"
             title="Yishun.asia"
             loading="eager"
             referrerPolicy="no-referrer"
