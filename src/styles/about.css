@@ -69,6 +69,10 @@
 
 @media screen and (max-width: 750px) {
   /* Styles for screens up to 750px width */
+  #about-outer-wrapper {
+    margin-top: -0.5em;
+  }
+
   #about-me-pic-one {
     max-width: 150px;
     height: auto;

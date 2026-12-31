@@ -22,7 +22,7 @@ export default function About() {
   };
 
   return (
-    <>
+    <div id="about-outer-wrapper">
       <h1 id="about-me-heading">About Me</h1>
       <p id="about-me-subheading">
         <em>dropping a few photos & a video here and there at random . . .</em>
@@ -185,6 +185,6 @@ export default function About() {
       <p className="foot-note">
         <em>Completely written by KAI without any use of AI</em>
       </p>
-    </>
+    </div>
   );
 }
